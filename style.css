@@ -5,7 +5,7 @@
 body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background: linear-gradient(160deg, #0b1220 0%, #16233b 55%, #1e3a5f 100%);
+  background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
   color: #e2e8f0;
   display: flex;
   justify-content: center;
@@ -15,24 +15,20 @@ body {
 
 .app {
   width: 100%;
-  max-width: 460px;
+  max-width: 480px;
 }
 
 h1 {
-  margin: 0 0 22px;
-  font-size: 30px;
-  font-weight: 800;
-  letter-spacing: -0.6px;
-  background: linear-gradient(90deg, #38bdf8, #a78bfa);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  margin: 0 0 20px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
 }
 
 input, button {
-  padding: 13px 15px;
-  border-radius: 12px;
-  border: 1px solid #2b3b55;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #334155;
   font-size: 16px;
   font-family: inherit;
 }
@@ -40,36 +36,28 @@ input, button {
 input {
   width: 100%;
   margin-bottom: 10px;
-  background: rgba(15, 23, 42, 0.7);
+  background: #1e293b;
   color: #e2e8f0;
   outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-input::placeholder {
-  color: #64748b;
+  transition: border-color 0.2s;
 }
 
 input:focus {
   border-color: #38bdf8;
-  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
 }
 
 button {
   width: 100%;
-  background: linear-gradient(90deg, #38bdf8, #60a5fa);
-  color: #0b1220;
+  background: #38bdf8;
+  color: #0f172a;
   border: none;
   cursor: pointer;
-  font-weight: 700;
-  letter-spacing: 0.2px;
-  transition: transform 0.1s, box-shadow 0.2s, filter 0.2s;
-  box-shadow: 0 6px 18px rgba(56, 189, 248, 0.25);
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
 }
 
 button:hover {
-  filter: brightness(1.08);
-  box-shadow: 0 8px 22px rgba(56, 189, 248, 0.35);
+  background: #7dd3fc;
 }
 
 button:active {
@@ -77,45 +65,40 @@ button:active {
 }
 
 #result {
-  margin-top: 26px;
+  margin-top: 24px;
   font-size: 16px;
-  line-height: 1.7;
-  animation: fadeIn 0.35s ease;
+  line-height: 1.6;
 }
 
 #result strong {
+  font-size: 22px;
   display: block;
-  font-size: 24px;
-  margin-bottom: 6px;
-  color: #f8fafc;
+  margin-bottom: 8px;
 }
 
 .forecast {
-  margin-top: 18px;
-  background: rgba(15, 23, 42, 0.55);
-  border: 1px solid #2b3b55;
-  border-radius: 16px;
-  padding: 16px 18px;
-  backdrop-filter: blur(6px);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  margin-top: 20px;
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 14px 16px;
 }
 
 .forecast h2 {
-  font-size: 12px;
-  font-weight: 700;
-  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 10px;
   color: #94a3b8;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
 }
 
 .day, .hour {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  padding: 8px 0;
+  padding: 6px 0;
   font-size: 15px;
-  border-bottom: 1px solid rgba(51, 65, 85, 0.6);
+  border-bottom: 1px solid #334155;
 }
 
 .day:last-child, .hour:last-child {
@@ -123,26 +106,16 @@ button:active {
 }
 
 .day span:last-child, .hour span:last-child {
-  font-weight: 700;
+  font-weight: 600;
   color: #38bdf8;
 }
 
-.day:hover, .hour:hover {
-  background: rgba(56, 189, 248, 0.06);
-  border-radius: 8px;
-  padding-left: 6px;
-  padding-right: 6px;
-  transition: background 0.15s;
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
 @media (max-width: 480px) {
-  body { padding: 22px 12px; }
-  h1 { font-size: 25px; }
-  #result strong { font-size: 21px; }
-  .forecast { padding: 14px; }
+  body {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
 }
